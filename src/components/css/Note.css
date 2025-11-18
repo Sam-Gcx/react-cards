@@ -1,0 +1,73 @@
+.note {
+    padding: 1.4rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.note textarea {
+    width: 100%;
+    min-height: 110px;
+    border: none;
+    outline: none;
+    resize: none;
+
+    background: transparent;
+    /* 让 textarea 融入卡片 */
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* 底部：左边字数，右边按钮 */
+.note-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.95rem;
+}
+
+/* Save 按钮做成小胶囊 */
+.save-btn {
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    background: transparent;
+    color: #fff;
+    padding: 0.2rem 0.9rem;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* 底部蓝色进度条 */
+.progress {
+    height: 4px;
+    border-radius: 999px;
+    background: #1e90ff;
+    /* 如果你以后要根据字数调整宽度，就改这个 width */
+    width: 100%;
+}
+
+.note__save:hover {
+    border: 1.5px solid #fff;
+    color: #4b1589
+}
+
+.note__delete {
+    cursor: pointer;
+}
+
+.note__delete:hover {
+    transform: scale(1, 1);
+}
+
+.char__progress {
+    background-color: #fff !important
+}
